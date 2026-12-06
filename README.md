@@ -1,4 +1,4 @@
-# 🎵 Festival de Música: mix de ingressos, canais e calendário de lotes
+# Festival de Música: mix de ingressos, canais e calendário de lotes
 
 Análise exploratória e estatística de **55.000 ingressos** vendidos em **48 edições de festivais (2019 a 2026)**, para ajudar uma produtora de eventos a decidir **quais setores vender, por quais canais e quando abrir cada lote**.
 
@@ -7,7 +7,7 @@ Análise exploratória e estatística de **55.000 ingressos** vendidos em **48 e
 
 ---
 
-## 📌 Resumo para o gestor
+## Resumo para o gestor
 
 - **A base é confiável:** 0 nulos, 0 duplicados, 0 vendas sem atração e 0 vendas registradas após o show.
 - **VIP e camarote pagam a conta:** são 25,3% dos ingressos e **58,5% do faturamento**.
@@ -18,7 +18,7 @@ Análise exploratória e estatística de **55.000 ingressos** vendidos em **48 e
 
 ---
 
-## 🎯 Cenário de negócio
+## Cenário de negócio
 
 A produtora quer usar o histórico de vendas para melhorar três decisões:
 
@@ -26,7 +26,7 @@ A produtora quer usar o histórico de vendas para melhorar três decisões:
 2. **Canais de venda:** site, app, bilheteria física e revenda parceira.
 3. **Calendário de lotes:** quando abrir e quando virar cada lote.
 
-## ❓ Perguntas de negócio
+## Perguntas de negócio
 
 | Pergunta do gestor | Por que importa | A base responde? |
 |---|---|---|
@@ -42,7 +42,7 @@ A produtora quer usar o histórico de vendas para melhorar três decisões:
 
 ---
 
-## 🗂️ Dados
+## Dados
 
 | Arquivo | Linhas | Conteúdo |
 |---|---:|---|
@@ -53,7 +53,7 @@ A produtora quer usar o histórico de vendas para melhorar três decisões:
 
 ---
 
-## 🔍 Metodologia
+## Metodologia
 
 O notebook segue uma sequência simples: **validar → calcular → interpretar**.
 
@@ -65,7 +65,7 @@ O notebook segue uma sequência simples: **validar → calcular → interpretar*
 
 ---
 
-## 📊 Principais resultados
+## Principais resultados
 
 ### Qualidade dos dados
 
@@ -108,7 +108,7 @@ A correlação entre antecedência e valor é **−0,0008**: o preço pago não 
 
 ---
 
-## 💡 Insights e recomendações
+## Insights e recomendações
 
 | # | Insight | Recomendação |
 |---|---|---|
@@ -121,7 +121,7 @@ A correlação entre antecedência e valor é **−0,0008**: o preço pago não 
 
 ---
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 Festival_de_Musica/
@@ -140,7 +140,7 @@ Festival_de_Musica/
 └── README.md
 ```
 
-## ▶️ Como executar
+## Como executar
 
 **No Google Colab (recomendado):**
 
@@ -150,13 +150,13 @@ Festival_de_Musica/
 
 **Localmente:** instale as bibliotecas com `pip install -r requirements.txt` e troque o caminho `/content/` por `../data/` nas duas células de importação (seção 6.1).
 
-## 🛠️ Ferramentas
+## Ferramentas
 
-Python · pandas · NumPy · Matplotlib · Seaborn · Google Colab
+Python · Pandas · NumPy · Matplotlib · Seaborn · Google Colab
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Leandro Gomes** · Analista de Dados
 [GitHub](https://github.com/leandroanalytics) · [LinkedIn](https://linkedin.com/in/leandroanalytics)
